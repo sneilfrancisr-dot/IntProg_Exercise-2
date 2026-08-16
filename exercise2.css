@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e0f2fe;
+  color: #333333;
+  padding: 40px 20px;
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://cdn.phototourl.com/free/2026-08-16-34706cd3-c1a8-4135-bd45-df6808c2f5c1.jpg'); /* PALITAN ITO NG IMAGE PATH MO */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.15;
+  z-index: -1;
+}
+
+  
+ 
+
+h1, .section-title {
+  text-align: center;
+  color: #1e293b;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.subject-title {
+  text-align: center;
+  color: #2563eb;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+}
+
+.portfolio-card {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.my-info {
+  background: linear-gradient(to left, white, lightblue);
+  padding: 35px 25px;
+  border-radius: 12px;
+  text-align: center;
+  border-top: 5px solid #2563eb;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+main.team-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.member-info {
+  background: linear-gradient(to left, white, lightblue);
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member-info:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.featured-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 3px solid #2563eb;
+}
+
+.member-img {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 3px solid #2563eb;
+}
+
+.role {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 5px 14px;
+  border-radius: 14px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.my-info h2 {
+  font-size: 1.35rem;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.member-info h3 {
+  font-size: 1.15rem;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.my-info p, .my-info .bio {
+  font-size: 1.05rem;
+  color: #1e293b;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.member-info p {
+  font-size: 0.95rem;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+.social-links {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-links a {
+  color: #2563eb;
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-links a:hover {
+  color: #1d4ed8;
+  transform: scale(1.15);
+}
+
+@media (max-width: 992px) {
+  main.team-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  main.team-info {
+    grid-template-columns: 1fr;
+  }
+
+  body {
+    padding: 25px 15px;
+  }
+}
+.my-info p,
+.my-info .bio,
+.member-info p,
+.social-links {
+  display: none;
+}
+
+.my-info.active p,
+.my-info.active .bio,
+.member-info.active p {
+  display: block;
+}
+
+.my-info.active .social-links,
+.member-info.active .social-links {
+  display: flex;
+}
+
+ 
